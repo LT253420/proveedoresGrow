@@ -6,6 +6,8 @@ import {
 
 import { auth, googleProvider } from '../config/firebase';
 
+import { authorizedUsers } from '../data/au.ts';
+
 import React, {
   createContext,
   useContext,
@@ -34,8 +36,7 @@ interface AuthContextType {
 const AuthContext = createContext<AuthContextType | undefined>(undefined);
 
 // Hash de la contraseña en SHA-256
-const PASSWORD_HASH =
-  '92ab7d1f29efd823cddcf0913fbc4eb209766797361f23aec2382d35b9fc3821';
+
 
 export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({
   children,
@@ -82,15 +83,41 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({
   session.remove('secondFactor');
 }, []);
 
-  const verifySecondFactor = useCallback(async (password: string): Promise<boolean> => {
-    const hash = await sha256Hex(password);
-    if (hash === PASSWORD_HASH) {
-      setIsSecondFactorVerified(true);
-      session.set('secondFactor', true);
-      return true;
-    }
+  
+const verifySecondFactor = useCallback(async (password: string): Promise<boolean> => {
+  if (!user?.email) {
+    setIsSecondFactorVerified(false);
+    session.set('secondFactor', false);
     return false;
-  }, []);
+  }
+
+  const email = user.email.trim().toLowerCase();
+
+  // Buscar la autorización correspondiente a esta cuenta Google
+  const authorizedUser = authorizedUsers[email];
+
+  // Comprobar que el usuario exista y esté habilitado
+  if (!authorizedUser || !authorizedUser.active) {
+    setIsSecondFactorVerified(false);
+    session.set('secondFactor', false);
+    return false;
+  }
+
+  // Calcular el hash de la contraseña ingresada
+  const hash = await sha256Hex(password);
+
+  // Comparar contra el hash asignado a este correo
+  if (hash === authorizedUser.passwordHash) {
+    setIsSecondFactorVerified(true);
+    session.set('secondFactor', true);
+    return true;
+  }
+
+  setIsSecondFactorVerified(false);
+  session.set('secondFactor', false);
+  return false;
+  }, [user]);
+
 
   const value: AuthContextType = {
     user,
