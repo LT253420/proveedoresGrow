@@ -10,7 +10,7 @@
 /* ==================== VARIABLES CSS ==================== */
 :root {
   /* Colores principales - Narajna #d86800 LED electronico */
-  --color-primary: #00ff00;
+  --color-primary: #d86800;
   --color-primary-light: #ff9100;
   --color-primary-dark: #cc5c00;
   --color-primary-glow: rgba(255, 136, 0, 0.4);
