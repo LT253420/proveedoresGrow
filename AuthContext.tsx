@@ -6,7 +6,7 @@ import {
 
 import { auth, googleProvider } from '../config/firebase';
 
-import { authorizedUsers } from '../data/AU';
+import { authorizedUsers } from '../data/AU.ts';
 
 import React, {
   createContext,
