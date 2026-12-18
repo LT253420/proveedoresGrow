@@ -149,16 +149,6 @@ export const fallasData: Falla[] = [
   },
 
   {
-    id: 6,
-    nombre: "BX CELL",
-    ubicacion: "San Miguel",
-    descripcion: "",
-    telefono: "https://wa.me/5491132961905",
-    direccion: "",
-    mapa: "https://maps.app.goo.gl/gB16ZsuHmYq1Ck4dA?g_st=ic",
-  },
-
-  {
     id: 7,
     nombre: "TecnoTake",
     ubicacion: "San Miguel",
@@ -450,7 +440,7 @@ export const fallasData: Falla[] = [
   descripcion: "Repuestos,Máquinas,Herramientas,Insumos y Más",
   pagina: "http://todocelurepuestos.com.ar",
   telefono: "https://wa.me/5491124061487",
-  direccion: "Número: (Venta Mayorista) | Número SAN JUSTO: https://wa.me/5491140386242 | Numero ONCE: https://wa.me/5491168730952 | Numero LOMAS DE ZAMORA: https://wa.me/5491159045913 | Numero LINIERS: https://wa.me/5491165675497 | Numero LA PLATA: https://wa.me/5491153452394 | Numero LAFERRERE: https://wa.me/5491131008995 | Numero LANÚS: https://wa.me/5491130120087"
+  direccion: " "
 },
 {
   id: 39,
@@ -943,13 +933,6 @@ export const fallasData: Falla[] = [
   direccion: "https://maps.app.goo.gl/ecBCZBAW3TzL8uQu6"
 },
 {
-  id: 99,
-  nombre: "Todo Celu Repuestos",
-  ubicacion: "San Justo",
-  descripcion: "",
-  telefono: "https://wa.me/5491140386242"
-},
-{
   id: 100,
   nombre: "LP REPUESTOS",
   ubicacion: "San Justo",
@@ -1199,7 +1182,61 @@ export const fallasData: Falla[] = [
   descripcion: "",
   telefono: "wa.me/522214135220",
   pagina: "grupoleor.com"
-}
+},
+{
+  id: 38,
+  nombre: "TODO CELU REPUESTOS",
+  ubicacion: "San justo",
+  descripcion: "Repuestos,Máquinas,Herramientas,Insumos y Más",
+  pagina: "http://todocelurepuestos.com.ar",
+  telefono: "https://wa.me/5491140386242",
+  direccion: " "
+},
+{
+  id: 38,
+  nombre: "TODO CELU REPUESTOS",
+  ubicacion: "Lomas de zamora",
+  descripcion: "Repuestos,Máquinas,Herramientas,Insumos y Más",
+  pagina: "http://todocelurepuestos.com.ar",
+  telefono: "https://wa.me/5491159045913",
+  direccion: " "
+},
+{
+  id: 38,
+  nombre: "TODO CELU REPUESTOS",
+  ubicacion: "Liniers",
+  descripcion: "Repuestos,Máquinas,Herramientas,Insumos y Más",
+  pagina: "http://todocelurepuestos.com.ar",
+  telefono: "https://wa.me/5491165675497",
+  direccion: " "
+},
+{
+  id: 38,
+  nombre: "TODO CELU REPUESTOS",
+  ubicacion: "La plata",
+  descripcion: "Repuestos,Máquinas,Herramientas,Insumos y Más",
+  pagina: "http://todocelurepuestos.com.ar",
+  telefono: "https://wa.me/5491153452394",
+  direccion: " "
+},
+{
+  id: 38,
+  nombre: "TODO CELU REPUESTOS",
+  ubicacion: "Laferrere",
+  descripcion: "Repuestos,Máquinas,Herramientas,Insumos y Más",
+  pagina: "http://todocelurepuestos.com.ar",
+  telefono: "https://wa.me/5491131008995",
+  direccion: " "
+},
+{
+  id: 38,
+  nombre: "TODO CELU REPUESTOS",
+  ubicacion: "Lanús",
+  descripcion: "Repuestos,Máquinas,Herramientas,Insumos y Más",
+  pagina: "http://todocelurepuestos.com.ar",
+  telefono: "https://wa.me/5491130120087",
+  direccion: " "
+},
 
 
   //acá termina la lista//
